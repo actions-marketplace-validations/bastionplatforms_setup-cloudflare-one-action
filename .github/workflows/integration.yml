@@ -41,7 +41,7 @@ jobs:
           - runner: ubuntu-24.04
             split: true
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
 
       - name: Install only
         if: matrix.split
